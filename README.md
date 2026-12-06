@@ -1,6 +1,6 @@
 ## Scalable Product Duplicate Detection using Locality-Sensitive Hashing
 
-Code for the individual paper of Sebastiaan van Helden (822236) for the course *Text Mining & Recommender Systems* (Erasmus University Rotterdam, 2026/2027).
+Code for the individual paper of Sebastiaan van Helden (822236) for the course *Text Mining & Recommender Systems* (Erasmus University Rotterdam, FEM21037,2026/2027).
 
 ### What this project is about
 
